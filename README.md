@@ -143,7 +143,7 @@ MindEase/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/MindEase.git
+git clone https://github.com/rohit-devs/MindEase.git
 cd MindEase
 ```
 
@@ -344,3 +344,4 @@ Building technology that cares about people.
 ## 📜 License
 
 This project is licensed under the MIT License.
+
